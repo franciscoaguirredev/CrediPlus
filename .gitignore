@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.db
+*.db-journal
+*.log
+.DS_Store
+
+
+#plugin
+.claude
+
